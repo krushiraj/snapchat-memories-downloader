@@ -31,9 +31,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/snapchat-memories-downloader"
-Repository = "https://github.com/YOUR_USERNAME/snapchat-memories-downloader"
-Issues = "https://github.com/YOUR_USERNAME/snapchat-memories-downloader/issues"
+Homepage = "https://github.com/krushiraj/snapchat-memories-downloader"
+Repository = "https://github.com/krushiraj/snapchat-memories-downloader"
+Issues = "https://github.com/krushiraj/snapchat-memories-downloader/issues"
 
 [project.scripts]
 snapchat-download = "snapchat_downloader.cli:main"

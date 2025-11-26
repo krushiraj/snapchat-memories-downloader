@@ -22,7 +22,7 @@ pip install snapchat-memories-downloader
 ### From Source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/snapchat-memories-downloader.git
+git clone https://github.com/krushiraj/snapchat-memories-downloader.git
 cd snapchat-memories-downloader
 pip install .
 ```
@@ -30,7 +30,7 @@ pip install .
 ### For Development
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/snapchat-memories-downloader.git
+git clone https://github.com/krushiraj/snapchat-memories-downloader.git
 cd snapchat-memories-downloader
 pip install -e .
 ```
